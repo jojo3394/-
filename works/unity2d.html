@@ -14,6 +14,16 @@
 <article class="feature"><h3>大腸ステージ</h3><p>ステージの回転やスイッチによる構造変化、状況に応じたリスポーン管理を実装。</p></article>
 <article class="feature"><h3>プレイヤー操作</h3><p>移動・ジャンプ・攻撃・マップ表示など、ゲームの基本操作を担当。</p></article>
 </div></section>
+<section class="detail-section"><h2>Design &amp; Improvements</h2>
+<p class="detail-copy">ギミックを個別に動かすだけでなく、プレイヤーの状況やステージ全体の進行と結び付けることを意識しました。実際のプレイを通じて、判定や難易度も調整しています。</p>
+<div class="feature-list improvement-list">
+<article class="feature"><span class="feature-number">01</span><h3>ステージ全体と連動するギミック</h3><p>ギミック単体の動作で終わらないよう、ステージの進行と連携する構成を意識しました。特にボス戦や回転ギミックでは、プレイヤーの位置やステージの状態に応じて処理を切り替えています。</p></article>
+<article class="feature"><span class="feature-number">02</span><h3>アニメーションと当たり判定の調整</h3><p>胃ステージでは、胃酸のアニメーションと実際の当たり判定がずれないように調整しました。見た目とゲーム内の判定が一致するようにし、プレイ中の違和感を減らすことを意識しました。</p></article>
+<article class="feature"><span class="feature-number">03</span><h3>ボスの行動と難易度の調整</h3><p>十二指腸ステージでは、ボスの攻撃頻度や行動パターンを調整しました。ボス戦としての達成感を得られるよう、攻撃の強さや展開を確認しながら調整しました。</p></article>
+<article class="feature"><span class="feature-number">04</span><h3>ステージ状態に応じたリスポーン</h3><p>大腸ステージでは、ステージの回転状態やスイッチの状態に応じてリスポーン地点を切り替える処理を実装しました。変化したステージ構造に合わせて、復帰後も進行できるようにしています。</p></article>
+<article class="feature"><span class="feature-number">05</span><h3>プレイテストを通じた難易度改善</h3><p>複数回のプレイテストを行い、他の人の反応やフィードバックをもとに難易度を調整しました。開発者が適切だと感じる難しさと、実際に遊ぶ人が感じる難しさには差があることを踏まえて改善しました。</p></article>
+</div>
+</section>
 <section class="detail-section"><h2>Stage Screenshots</h2><p class="detail-copy">PDFポートフォリオに掲載した実際のゲーム画面を使用しています。</p><div class="media-grid">
 <figure class="media-item"><img src="../images/unity2d/mouth-stage.jpg" alt="口ステージ：舌のアクションギミック"><figcaption>口ステージ：歯による回復・舌を伸ばすアクション</figcaption></figure>
 <figure class="media-item"><img src="../images/unity2d/stomach-stage.jpg" alt="胃ステージ：胃酸と胃酸スライム"><figcaption>胃ステージ：胃酸によるダメージ・胃酸スライムの攻撃</figcaption></figure>
