@@ -1,107 +1,71 @@
-
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Game Programmer Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ゲームプログラマーを目指す学生の作品・技術ポートフォリオ。Unity、Unreal Engine、C++でのゲーム制作を紹介します。">
+  <title>Portfolio | Game Programmer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
-<body>
+<body id="top">
+  <header class="site-header">
+    <a class="logo" href="index.html">GAME<span> / </span>PORTFOLIO</a>
+    <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false">☰</button>
+    <nav class="global-nav" aria-label="メインナビゲーション">
+      <a href="#about">ABOUT</a><a href="#works">WORKS</a><a href="#skills">SKILLS</a><a href="#contact">CONTACT</a>
+    </nav>
+  </header>
 
-    <header>
-        <a href="#" class="logo">PORTFOLIO</a>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">GAME PROGRAMMER PORTFOLIO</p>
+        <h1>Creating<br><span>Game Experiences.</span></h1>
+        <p class="hero-lead">技術で、プレイヤーの印象に残るゲーム体験を実現する。</p>
+        <p class="hero-copy">Unity・Unreal Engine・C++を用いたゲーム制作と、実装した機能や開発での工夫を紹介します。</p>
+        <a class="button button-primary" href="#works">作品を見る <span>↓</span></a>
+      </div>
+      <div class="hero-mark" aria-hidden="true"><span>PLAY</span><span>CREATE</span><span>CODE</span></div>
+    </section>
 
-        <nav>
-            <a href="#about">ABOUT</a>
-            <a href="#works">WORKS</a>
-            <a href="#skills">SKILLS</a>
-            <a href="#contact">CONTACT</a>
-        </nav>
-    </header>
+    <section class="section about-section" id="about">
+      <div class="section-heading"><p class="eyebrow">ABOUT</p><h2>Profile<span>.</span></h2></div>
+      <div class="about-layout">
+        <div><p class="about-name">白石 丈</p><p class="muted">ゲームプログラマー志望</p></div>
+        <div class="about-description">
+          <p>大学でプログラミングを学びながら、UnityやUnreal Engineを使用したゲーム制作に取り組んでいます。</p>
+          <p>プレイヤーの反応を考えながら、操作感やギミックなど、遊んでいて楽しいと感じられる体験を技術で形にすることを目指しています。</p>
+          <p>チーム制作では、担当機能を実装するだけでなく、メンバーと相談しながらゲーム全体を完成させることを大切にしています。</p>
+        </div>
+      </div>
+    </section>
 
-    <main>
-        <section class="hero">
-            <p class="subtitle">GAME PROGRAMMER PORTFOLIO</p>
-            <h1>Creating<br>Game Experiences.</h1>
-            <p class="hero-text">
-                技術でゲームの面白さを実現する。
-            </p>
-            <a href="#works" class="main-button">VIEW WORKS ↓</a>
-        </section>
+    <section class="section works-section" id="works">
+      <div class="section-heading"><p class="eyebrow">SELECTED WORKS</p><h2>Projects<span>.</span></h2><p class="section-intro">これまでに制作したゲームと、担当した実装内容を紹介します。</p></div>
+      <div class="project-grid">
+        <a class="project-card" href="works/unity2d.html"><div class="project-visual visual-2d"><span>UNITY / 2D ACTION</span><b>01</b></div><div class="project-info"><p class="project-meta">TEAM DEVELOPMENT · C#</p><h3>Unity 2D Action</h3><p>体内を冒険する全7ステージの2Dアクションゲーム。</p><span class="text-link">VIEW PROJECT ↗</span></div></a>
+        <a class="project-card" href="works/unity3d.html"><div class="project-visual visual-3d"><span>UNITY / 3D ACTION</span><b>02</b></div><div class="project-info"><p class="project-meta">INDIVIDUAL DEVELOPMENT · C#</p><h3>Unity 3D Action</h3><p>敵AIやスタミナ、回避などの戦闘要素を実装した3Dアクション。</p><span class="text-link">VIEW PROJECT ↗</span></div></a>
+        <a class="project-card" href="works/ue5.html"><div class="project-visual visual-ue"><span>UNREAL ENGINE 5</span><b>03</b></div><div class="project-info"><p class="project-meta">TEAM DEVELOPMENT · C++</p><h3>UE5 Action Game</h3><p>水中神殿を舞台にしたボス戦中心のアクションゲーム。</p><span class="text-link">VIEW PROJECT ↗</span></div></a>
+        <a class="project-card" href="works/directx9.html"><div class="project-visual visual-dx"><span>DIRECTX 9 / C++</span><b>04</b></div><div class="project-info"><p class="project-meta">INDIVIDUAL DEVELOPMENT</p><h3>Color-bit Zzz</h3><p>C++・DirectX 9で制作した2Dシューティングゲーム。</p><span class="text-link">VIEW PROJECT ↗</span></div></a>
+      </div>
+    </section>
 
-        <section id="about" class="section">
-            <p class="section-label">ABOUT</p>
-            <h2>Profile</h2>
-            <p>
-                ゲームプログラマーを目指して、
-                UnityやUnreal Engineを使用したゲーム開発に取り組んでいます。
-                プレイヤーが楽しいと感じるゲーム体験を、
-                プログラミングで実現することを目指しています。
-            </p>
-        </section>
+    <section class="section skills-section" id="skills">
+      <div class="section-heading"><p class="eyebrow">SKILLS</p><h2>Technical Skills<span>.</span></h2></div>
+      <div class="skills-grid">
+        <div class="skill-item"><span class="skill-category">LANGUAGE</span><h3>C++</h3><p>大学での学習、DirectX 9を用いたゲーム制作、Unreal Engineでの実装。</p></div>
+        <div class="skill-item"><span class="skill-category">LANGUAGE</span><h3>C#</h3><p>Unityでのゲームロジック、UI、敵AI、戦闘システムの実装。</p></div>
+        <div class="skill-item"><span class="skill-category">ENGINE</span><h3>Unity</h3><p>2D・3Dゲーム制作、物理演算、UI、シーン遷移など。</p></div>
+        <div class="skill-item"><span class="skill-category">ENGINE</span><h3>Unreal Engine 5</h3><p>C++を中心としたゲームプレイ実装とBlueprint連携。</p></div>
+        <div class="skill-item"><span class="skill-category">TOOLS</span><h3>Git / GitHub</h3><p>チーム制作でのソースコード管理。</p></div>
+        <div class="skill-item"><span class="skill-category">TOOLS</span><h3>Visual Studio</h3><p>C++・C#の開発環境として使用。</p></div>
+      </div>
+      <p class="small-note">※スキルの記載は、実際に使用した経験のある技術・ツールを中心にしています。</p>
+    </section>
 
-        <section id="works" class="section">
-            <p class="section-label">WORKS</p>
-            <h2>My Projects</h2>
-
-            <div class="work-grid">
-
-                <article class="work-card">
-                    <div class="work-image">2D ACTION GAME</div>
-                    <h3>Unity 2D Action</h3>
-                    <p>Unity / C#</p>
-                    <p>4人チームで制作した2Dアクションゲーム。</p>
-                </article>
-
-                <article class="work-card">
-                    <div class="work-image">3D ACTION GAME</div>
-                    <h3>Unity 3D Action</h3>
-                    <p>Unity / C#</p>
-                    <p>敵AIや戦闘システムを実装した3Dアクションゲーム。</p>
-                </article>
-
-                <article class="work-card">
-                    <div class="work-image">UE5 ACTION GAME</div>
-                    <h3>Unreal Engine 5</h3>
-                    <p>UE5 / C++</p>
-                    <p>ボス戦や回避・ガードなどを実装したアクションゲーム。</p>
-                </article>
-
-                <article class="work-card">
-                    <div class="work-image">2D SHOOTING</div>
-                    <h3>DirectX9 Shooter</h3>
-                    <p>C++ / DirectX9</p>
-                    <p>C++で制作した2Dシューティングゲーム。</p>
-                </article>
-
-            </div>
-        </section>
-
-        <section id="skills" class="section">
-            <p class="section-label">SKILLS</p>
-            <h2>Technical Skills</h2>
-            <div class="skill-list">
-                <span>C++</span>
-                <span>C#</span>
-                <span>Unity</span>
-                <span>Unreal Engine 5</span>
-                <span>Git / GitHub</span>
-                <span>Visual Studio</span>
-            </div>
-        </section>
-
-        <section id="contact" class="section">
-            <p class="section-label">CONTACT</p>
-            <h2>Contact</h2>
-            <p>ご覧いただきありがとうございます。</p>
-        </section>
-    </main>
-
-    <footer>
-        <p>© 2026 Game Programmer Portfolio</p>
-    </footer>
-
-    <script src="script.js"></script>
+    <section class="contact-section" id="contact"><p class="eyebrow">THANK YOU FOR VIEWING</p><h2>Thank you.</h2><p>ご覧いただきありがとうございます。</p><a class="button button-outline" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">BACK TO TOP ↑</a></section>
+  </main>
+  <footer><span>GAME / PORTFOLIO</span><span>© 2026</span></footer>
 </body>
 </html>
