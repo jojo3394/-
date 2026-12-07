@@ -13,3 +13,9 @@
 /* Project-specific atmosphere for detail page headers */
 .page-hero.theme-body{background:radial-gradient(ellipse at 82% 20%,rgba(215,104,123,.20),transparent 32%),radial-gradient(ellipse at 15% 90%,rgba(146,63,89,.18),transparent 38%),linear-gradient(120deg,#321f30,#0b0d12 78%)}
 .page-hero.theme-underwater{background:radial-gradient(ellipse at 80% 0%,rgba(67,192,213,.22),transparent 34%),radial-gradient(ellipse at 15% 100%,rgba(20,112,142,.22),transparent 42%),linear-gradient(120deg,#0d3448,#0b0d12 78%)}
+
+/* The Digest Unchi: actual screenshots from the supplied project portfolio */
+.visual-2d-image{background-image:linear-gradient(0deg,rgba(15,10,12,.55),rgba(15,10,12,.08)),url('../images/unity2d/title-screen.jpg');background-size:cover;background-position:center;}
+.visual-2d-image:before{display:none;}
+.hero-screenshot img{height:auto;max-height:520px;object-fit:contain;background:#08090c;}
+.role-copy{margin-top:22px;}
